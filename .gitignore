@@ -1,0 +1,30 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 大模型权重与大文件
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+*.parquet
+*.tar.gz
+*.zip
+
+# 常见训练输出、模型与数据目录（如有需要保留的小文件可删掉对应行）
+checkpoints/
+models/
+output/
+outputs/
+saves/
+logs/
+wandb/
+.cache/
+*.log
+data/raw/
